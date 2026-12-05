@@ -1,4 +1,9 @@
 {
   "default": "en",
-  "supported": ["en", "fr", "de"]
+  "supported": [
+    "de",
+    "en",
+    "es",
+    "fr"
+  ]
 }
